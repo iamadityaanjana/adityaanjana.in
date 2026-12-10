@@ -13,6 +13,11 @@ const inter = Inter_Tight({
 export const metadata: Metadata = {
   title: 'Aditya Anjana',
   description: 'Software Engineer. I love building things and helping people.',
+  verification: {
+    other: {
+      'clave-site-verification': 'l57dgsb1313jauo93hte',
+    },
+  },
   openGraph: {
     url: 'https://adityaanjana.in/',
     siteName: 'Aditya Anjana Portfolio',
